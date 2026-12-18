@@ -4,6 +4,10 @@ All notable changes per release. Versions follow [semver](https://semver.org)
 pre-1.0 conventions: minor bumps may include breaking REST changes (called
 out explicitly), patch bumps are docs / build / fixes only.
 
+## v0.23.3, 2026-12-18
+
+- Both image variants ship Pi 1.10.0.
+
 ## v0.23.2, 2026-11-27
 
 - The agent skill now covers only using a pibox that is already installed and running: the `pibox` command and the HTTP, OpenAI-compatible, MCP, Telegram and cron surfaces. Installer steps, wrapper internals and server setup are out of the skill and stay in the [documentation](https://psyb0t.github.io/docker-pibox/) and the README. `references/setup.md` is removed.
